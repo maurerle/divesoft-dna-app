@@ -98,11 +98,14 @@ Open [http://localhost:8080](http://localhost:8080) → **Connect DNA** → **Ca
 
 Fonts are self-hosted under `web/fonts/` (no Google Fonts / CDN).
 
+A small service worker (`sw.js`) caches the page, scripts, styles, and local fonts so the UI works offline after the first visit. Web Bluetooth still needs a BLE adapter; no network is required for DNA talk.
+
 | Path | Role |
 |------|------|
 | `web/index.html` | Page shell |
 | `web/app.js` | Web Bluetooth + O₂ logic |
 | `web/styles.css` | UI |
+| `web/sw.js` | Offline cache |
 | `web/fonts/` | Self-hosted Fraunces + Figtree |
 
 ## Roadmap

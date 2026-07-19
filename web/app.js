@@ -389,8 +389,15 @@ function initCompat() {
       "This browser has no Web Bluetooth. Use Chrome or Edge on desktop/Android.";
   } else {
     el.compat.textContent =
-      "Chrome / Edge · no server needed · calibration stays in this browser.";
+      "Chrome / Edge · works offline after first visit · calibration stays in this browser.";
   }
+}
+
+function registerServiceWorker() {
+  if (!("serviceWorker" in navigator) || !window.isSecureContext) return;
+  navigator.serviceWorker.register("./sw.js").catch((err) => {
+    console.warn("Service worker registration failed:", err);
+  });
 }
 
 el.btnConnect.addEventListener("click", () => {
@@ -411,4 +418,5 @@ window.addEventListener("keydown", (e) => {
 });
 
 initCompat();
+registerServiceWorker();
 setConnectedUi(false);
