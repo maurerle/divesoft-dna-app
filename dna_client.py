@@ -36,7 +36,7 @@ from bleak.backends.device import BLEDevice
 from bleak.backends.scanner import AdvertisementData
 
 P0_ATMOSPHERE = 101325.0  # Pa — same constant as the app
-DEFAULT_CAL_O2_PERCENT = 20.9
+DEFAULT_CAL_O2_PERCENT = 21.0
 DEFAULT_CAL_FILE = Path(__file__).resolve().parent / "dna_calibration.json"
 DIVESOFT_COMPANY_ID = 0x0BCB
 SVC_DIVESOFT_LEGACY = "0000fcef-0000-1000-8000-00805f9b34fb"

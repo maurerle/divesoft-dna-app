@@ -1,6 +1,6 @@
 # divesoft-dna
 
-Open tools for the **Divesoft DNA** oxygen analyzer over Bluetooth Low Energy.
+Open tools for the [Divesoft DNA](https://www.divesoft.com/en/products/analyzers/dna) oxygen analyzer over Bluetooth Low Energy.
 
 This repository starts with a Python CLI that talks to the DNA the same way [DIVESOFT.APP](https://divesoft.com/) does: notify on the DNA Data characteristic, parse the 8-byte payload, and compute O₂% with a local one-point calibration.
 
@@ -37,7 +37,7 @@ While connected:
 
 | Key | Action |
 |-----|--------|
-| `o` | Calibrate to air (default **20.9%** O₂) |
+| `o` | Calibrate to air (default **21%** O₂) |
 | `q` | Quit |
 
 Useful flags:
@@ -94,7 +94,7 @@ cd web
 python3 -m http.server 8080
 ```
 
-Open [http://localhost:8080](http://localhost:8080) → **Connect DNA** → **Calibrate air (20.9%)** (or press `o`).
+Open [http://localhost:8080](http://localhost:8080) → **Connect DNA** → **Calibrate air (21%)** (or press `o`).
 
 Fonts are self-hosted under `web/fonts/` (no Google Fonts / CDN).
 

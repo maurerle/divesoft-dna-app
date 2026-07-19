@@ -4,7 +4,7 @@
  */
 
 const P0_ATMOSPHERE = 101325;
-const DEFAULT_CAL_O2_PERCENT = 20.9;
+const DEFAULT_CAL_O2_PERCENT = 21;
 const CAL_STORAGE_KEY = "dna-oxygen-calibration-v1";
 
 const SVC_DNA = "0bcb0001-0be0-4c5a-8f2b-ccb9e8cdbb1f";

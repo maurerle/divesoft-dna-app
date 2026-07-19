@@ -1,5 +1,5 @@
 /* DNA Oxygen — simple offline cache for static assets. */
-const CACHE = "dna-oxygen-v2";
+const CACHE = "dna-oxygen-v3";
 
 const ASSETS = [
   "./",
