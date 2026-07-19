@@ -1,3 +1,35 @@
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/fraunces-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/fraunces-700.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/figtree-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/figtree-600.woff2") format("woff2");
+}
+
 :root {
   --ink: #10231f;
   --muted: #3d5a52;
@@ -8,8 +40,8 @@
   --accent-deep: #0a4538;
   --warn: #9a3412;
   --shadow: 0 18px 50px rgba(16, 35, 31, 0.12);
-  --font-display: "Fraunces", Georgia, serif;
-  --font-body: "Figtree", "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Figtree", "Segoe UI", Roboto, sans-serif;
 }
 
 * {
@@ -92,7 +124,7 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.14em;
   font-size: 0.75rem;
-  font-weight: 650;
+  font-weight: 600;
   color: var(--muted);
 }
 
@@ -115,7 +147,7 @@ body {
 .o2-unit {
   margin: 0.2rem 0 0;
   font-size: 1.1rem;
-  font-weight: 650;
+  font-weight: 600;
   color: var(--muted);
 }
 
@@ -143,14 +175,14 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--muted);
-  font-weight: 650;
+  font-weight: 600;
 }
 
 .meta-value {
   display: block;
   margin-top: 0.25rem;
   font-size: 1.02rem;
-  font-weight: 550;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
@@ -167,7 +199,7 @@ body {
   background: rgba(255, 252, 247, 0.9);
   color: var(--ink);
   font: inherit;
-  font-weight: 650;
+  font-weight: 600;
   padding: 0.85rem 1.15rem;
   border-radius: 999px;
   cursor: pointer;

@@ -96,11 +96,14 @@ python3 -m http.server 8080
 
 Open [http://localhost:8080](http://localhost:8080) → **Connect DNA** → **Calibrate air (20.9%)** (or press `o`).
 
+Fonts are self-hosted under `web/fonts/` (no Google Fonts / CDN).
+
 | Path | Role |
 |------|------|
 | `web/index.html` | Page shell |
 | `web/app.js` | Web Bluetooth + O₂ logic |
 | `web/styles.css` | UI |
+| `web/fonts/` | Self-hosted Fraunces + Figtree |
 
 ## Roadmap
 
