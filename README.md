@@ -81,10 +81,31 @@ O2% = round(V_avg × k × (101325 / P) × 1000) / 10
 
 `k` is computed on the phone/PC and is **not** written to the device.
 
+## Web Bluetooth client
+
+Static, **client-only** UI (no server API). Uses the same DNA parse + calibration math; stores `k` in the browser’s `localStorage`.
+
+**Browsers:** Chrome or Edge on desktop/Android. Safari / iOS do not support Web Bluetooth.
+
+Serve over a secure context (`localhost` or HTTPS):
+
+```bash
+cd web
+python3 -m http.server 8080
+```
+
+Open [http://localhost:8080](http://localhost:8080) → **Connect DNA** → **Calibrate air (20.9%)** (or press `o`).
+
+| Path | Role |
+|------|------|
+| `web/index.html` | Page shell |
+| `web/app.js` | Web Bluetooth + O₂ logic |
+| `web/styles.css` | UI |
+
 ## Roadmap
 
 - [x] Python BLE client (`dna_client.py`)
-- [ ] Static Web Bluetooth UI (Chrome / Edge)
+- [x] Static Web Bluetooth UI (`web/`)
 - [ ] Packaging / releases
 
 ## License

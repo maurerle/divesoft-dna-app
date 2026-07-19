@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DNA Oxygen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;550;650&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="brand">
+      <p class="brand-mark">DNA Oxygen</p>
+      <p class="brand-sub">Client-only Web Bluetooth analyzer</p>
+    </header>
+
+    <section class="readout" aria-live="polite">
+      <p class="o2-label">Oxygen</p>
+      <p class="o2-value" id="o2Value">—</p>
+      <p class="o2-unit" id="o2Unit">%</p>
+      <p class="o2-hint" id="o2Hint">Connect a DNA to begin</p>
+    </section>
+
+    <section class="meta" id="meta">
+      <div class="meta-item">
+        <span class="meta-label">Avg</span>
+        <span class="meta-value" id="avgValue">—</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Instant</span>
+        <span class="meta-value" id="voltValue">—</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Pressure</span>
+        <span class="meta-value" id="pressureValue">—</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Battery</span>
+        <span class="meta-value" id="batteryValue">—</span>
+      </div>
+    </section>
+
+    <section class="actions">
+      <button type="button" class="btn primary" id="btnConnect">Connect DNA</button>
+      <button type="button" class="btn" id="btnCalibrate" disabled>Calibrate air (20.9%)</button>
+      <button type="button" class="btn ghost" id="btnDisconnect" disabled>Disconnect</button>
+    </section>
+
+    <section class="device" id="deviceInfo" hidden>
+      <p id="deviceLine"></p>
+      <p class="device-cal" id="calLine"></p>
+    </section>
+
+    <p class="status" id="status"></p>
+    <p class="compat" id="compat"></p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
