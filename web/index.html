@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f6b56">
-  <meta name="description" content="Client-only Web Bluetooth client for the Divesoft DNA oxygen analyzer.">
+  <meta name="description" content="Unofficial client-only Web Bluetooth app compatible with the Divesoft DNA oxygen analyzer.">
   <title>DNA Oxygen</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon-192.png" type="image/png">
@@ -17,14 +17,14 @@
   <main class="shell">
     <header class="brand">
       <p class="brand-mark">DNA Oxygen</p>
-      <p class="brand-sub">Client-only Web Bluetooth analyzer</p>
+      <p class="brand-sub">Compatible with Divesoft DNA · client-only Web Bluetooth</p>
     </header>
 
     <section class="readout" aria-live="polite">
       <p class="o2-label">Oxygen</p>
       <p class="o2-value" id="o2Value">—</p>
       <p class="o2-unit" id="o2Unit">%</p>
-      <p class="o2-hint" id="o2Hint">Connect a DNA to begin</p>
+      <p class="o2-hint" id="o2Hint">Connect a Divesoft DNA to begin</p>
     </section>
 
     <section class="meta" id="meta">
@@ -47,7 +47,7 @@
     </section>
 
     <section class="actions">
-      <button type="button" class="btn primary" id="btnConnect">Connect DNA</button>
+      <button type="button" class="btn primary" id="btnConnect">Connect Divesoft DNA</button>
       <button type="button" class="btn" id="btnCalibrate" disabled>Calibrate air (21%)</button>
       <button type="button" class="btn ghost" id="btnDisconnect" disabled>Disconnect</button>
     </section>

@@ -143,7 +143,7 @@ function setConnectedUi(connected) {
   el.btnConnect.disabled = connected;
   el.btnDisconnect.disabled = !connected;
   el.btnCalibrate.disabled = !connected;
-  el.btnConnect.textContent = connected ? "Connected" : "Connect DNA";
+  el.btnConnect.textContent = connected ? "Connected" : "Connect Divesoft DNA";
 }
 
 function renderSample(sample) {
@@ -389,7 +389,7 @@ function initCompat() {
       "This browser has no Web Bluetooth. Use Chrome or Edge on desktop/Android.";
   } else {
     el.compat.textContent =
-      "Chrome / Edge · works offline after first visit · calibration stays in this browser.";
+      "Compatible with Divesoft DNA · Chrome / Edge · offline after first visit · unofficial.";
   }
 }
 

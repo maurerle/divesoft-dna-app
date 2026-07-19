@@ -1,7 +1,7 @@
 {
   "name": "DNA Oxygen",
   "short_name": "DNA Oxygen",
-  "description": "Client-only Web Bluetooth client for the Divesoft DNA oxygen analyzer.",
+  "description": "Unofficial client-only Web Bluetooth app compatible with the Divesoft DNA oxygen analyzer.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
